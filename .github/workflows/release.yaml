@@ -50,5 +50,4 @@ jobs:
         run: |
           npx \
             --package semantic-release@25.0.3 \
-            --package conventional-changelog-conventionalcommits@9.3.1 \
             semantic-release
