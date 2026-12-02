@@ -24,7 +24,6 @@ jobs:
         uses: actions/checkout@v6
         with:
           fetch-depth: 0
-          token: ${{ secrets.GH_REPO_ACCESS }}
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v5
@@ -37,11 +36,6 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: pnpm
-
-      - name: Configure Git User
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
       - name: Install Dependencies
         run: pnpm install --frozen-lockfile
@@ -56,7 +50,5 @@ jobs:
         run: |
           npx \
             --package semantic-release@25.0.3 \
-            --package @semantic-release/changelog@6.0.3 \
-            --package @semantic-release/git@10.0.1 \
             --package conventional-changelog-conventionalcommits@9.3.1 \
             semantic-release
