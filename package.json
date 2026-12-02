@@ -1,6 +1,6 @@
 {
   "name": "@amplience/action-extension-sdk",
-  "version": "1.0.0",
+  "version": "0.0.0-development",
   "description": "Official JavaScript SDK for Amplience Action Extensions",
   "type": "module",
   "main": "./dist/index.js",
